@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light-gray">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ Thị Quỳnh Như — Sinh viên Đại học Ngoại Thương (FTU) | Portfolio</title>
+  <meta name="description" content="Portfolio của Hồ Thị Quỳnh Như — Sinh viên năm 2 ngành Digital Marketing tại Đại học Ngoại Thương (FTU). Vui vẻ, luôn tươi cười, tư duy logic và thành thạo Tin học văn phòng." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ">
+        <img src="assets/quynh-nhu.jpg" alt="Ảnh đại diện Hồ Thị Quỳnh Như" class="brand-avatar" />
+        <span class="brand-text">
+          <strong>Hồ Thị Quỳnh Như</strong>
+          <small>Sinh viên Đại học Ngoại Thương &middot; FTU K64</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#ftu-identity">01. Dấu ấn FTU</a>
+        <a href="#skills">02. Kỹ năng</a>
+        <a href="#experience">03. Kinh nghiệm</a>
+        <a href="#roadmap">04. Mục tiêu</a>
+        <a href="#contact">05. Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="coord-pill" id="cursor-coords" title="Tọa độ chuyển động trên mặt phẳng">
+          (x: 0, y: 0)
+        </div>
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Đổi sắc độ xám sáng / xám khói" title="Đổi giao diện Xám sáng / Xám khói">
+          <span class="theme-label" id="theme-label">Xám khói</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="print-btn">
+          Xuất PDF
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#ftu-identity">01. Dấu ấn Sinh viên Ngoại Thương</a>
+      <a href="#skills">02. Không gian Kỹ năng</a>
+      <a href="#experience">03. Kinh nghiệm &amp; Thành tích</a>
+      <a href="#roadmap">04. Quỹ đạo Phát triển</a>
+      <a href="#contact">05. Liên hệ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <canvas id="math-canvas" aria-hidden="true"></canvas>
+      <div class="ambient-orb orb-1" aria-hidden="true"></div>
+      <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="ftu-banner">
+            <span class="ftu-crest" aria-hidden="true">FTU</span>
+            <span>SINH VIÊN ĐẠI HỌC NGOẠI THƯƠNG &middot; NGÀNH DIGITAL MARKETING (K64)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hồ Thị Quỳnh Như
+            <span class="hero-subtitle">Cộng tác viên Hỗ trợ Văn phòng &middot; Luôn Tươi Cười &amp; Năng Động Chuẩn FTU</span>
+          </h1>
+
+          <p class="hero-lead">
+            Mang tinh thần năng động, bản lĩnh và sự chỉn chu của <strong>sinh viên Đại học Ngoại Thương</strong>,
+            mình luôn giữ nguồn năng lượng <strong>vui vẻ, hòa đồng và luôn luôn tươi cười</strong> trong mọi công việc.
+            Kết hợp cùng nền tảng Tin học văn phòng đạt điểm A, tư duy logic và tính kỷ luật cao,
+            mình sẵn sàng hỗ trợ tận tâm cho công tác hành chính và các hoạt động chung của khoa.
+          </p>
+
+          <!-- Joyful Math Identity Equation -->
+          <div class="formula-card" aria-label="Phương trình năng lực sinh viên Ngoại Thương">
+            <div class="formula-header">
+              <span>PHƯƠNG TRÌNH FTU &times; TOÁN HỌC // y = x&sup2; (ĐƯỜNG CONG NỤ CƯỜI)</span>
+              <span>&#9786; &gt; 0</span>
+            </div>
+            <div class="formula-body">
+              <span class="math-var">Bản lĩnh FTU</span>
+              <span class="math-op">=</span>
+              <span class="math-paren">(</span>
+              <span class="math-term">Tư duy Logic</span>
+              <span class="math-op">+</span>
+              <span class="math-term">Kỷ luật Số liệu</span>
+              <span class="math-paren">)</span>
+              <span class="math-op">&times;</span>
+              <span class="math-term accent-term">Nụ cười Tươi</span>
+              <span class="math-op">&rArr;</span>
+              <span class="math-result">Hiệu quả Bền vững</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#skills" class="btn btn-primary">Khám phá Năng lực &rarr;</a>
+            <button type="button" class="btn btn-outline copy-trigger" data-copy="k64.2515570048@ftu.edu.vn" data-label="Email FTU">
+              Sao chép Email FTU
+            </button>
+          </div>
+
+          <!-- FTU Quick Highlights Strip -->
+          <div class="hero-metrics-inline">
+            <div class="inline-stat">
+              <strong>Đại học Ngoại Thương</strong>
+              <span>Sinh viên Năm 2 · K64</span>
+            </div>
+            <div class="inline-stat">
+              <strong>Điểm A</strong>
+              <span>Tin học Văn phòng</span>
+            </div>
+            <div class="inline-stat">
+              <strong>100% Tích cực</strong>
+              <span>Luôn tươi cười &amp; Nhanh nhẹn</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seamless Frameless Portrait Blending Into Light Gray Background -->
+        <div class="hero-portrait-stage reveal" data-parallax>
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <svg class="portrait-orbit" viewBox="0 0 420 420" aria-hidden="true">
+            <circle cx="210" cy="210" r="176" class="orbit-ring" />
+            <circle cx="210" cy="210" r="198" class="orbit-ring dashed" />
+            <path d="M 155 340 Q 210 385 265 340" class="orbit-smile" />
+          </svg>
+          <img src="assets/quynh-nhu.jpg" alt="Chân dung Hồ Thị Quỳnh Như — Sinh viên Đại học Ngoại Thương tươi cười" class="hero-photo-seamless" />
+          <div class="floating-note note-top" aria-hidden="true">FTUer &middot; K64 &#10024;</div>
+          <div class="floating-note note-bottom" aria-hidden="true">Luôn tươi cười &amp; Sẵn sàng &#9786;</div>
+        </div>
+      </div>
+
+      <!-- Kinetic Marquee Strip -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>ĐẠI HỌC NGOẠI THƯƠNG (FTU)</span>
+          <span>&bull;</span>
+          <span>DIGITAL MARKETING K64</span>
+          <span>&bull;</span>
+          <span>VUI VẺ &amp; LUÔN TƯƠI CƯỜI</span>
+          <span>&bull;</span>
+          <span>TƯ DUY LOGIC &amp; XỬ LÝ SỐ LIỆU</span>
+          <span>&bull;</span>
+          <span>ĐIỂM A TIN HỌC VĂN PHÒNG</span>
+          <span>&bull;</span>
+          <span>ĐẠI HỌC NGOẠI THƯƠNG (FTU)</span>
+          <span>&bull;</span>
+          <span>DIGITAL MARKETING K64</span>
+          <span>&bull;</span>
+          <span>VUI VẺ &amp; LUÔN TƯƠI CƯỜI</span>
+          <span>&bull;</span>
+          <span>TƯ DUY LOGIC &amp; XỬ LÝ SỐ LIỆU</span>
+          <span>&bull;</span>
+          <span>ĐIỂM A TIN HỌC VĂN PHÒNG</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: FTU IDENTITY & AXIOMS -->
+    <section id="ftu-identity" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 // DẤU ẤN SINH VIÊN ĐẠI HỌC NGOẠI THƯƠNG</span>
+          <h2 class="section-title">Năng động Ngoại Thương &mdash; Vui vẻ, Logic &amp; Kỷ luật</h2>
+          <p class="section-desc">
+            Môi trường Đại học Ngoại Thương rèn cho mình tác phong nhanh nhẹn, tư duy mạch lạc trong Digital Marketing và tinh thần cởi mở, luôn giữ nụ cười thân thiện khi hỗ trợ thầy cô và sinh viên.
+          </p>
+        </div>
+
+        <div class="theorem-layout">
+          <article class="theorem-box reveal">
+            <div class="theorem-tag">HỒ SƠ ĐỊNH VỊ BẢN THÂN &middot; FTU</div>
+            <h3>Sinh viên Năm 2 Digital Marketing — Đại học Ngoại Thương</h3>
+            <p>
+              Với nền tảng học tập tại <strong>Đại học Ngoại Thương (FTU)</strong>, mình kết hợp tinh thần ham học hỏi, sự cẩn trọng trong từng con số và phong thái giao tiếp vui vẻ, hòa đồng.
+            </p>
+            <p>
+              Mình mong muốn được đóng góp trong vai trò <strong>Cộng tác viên hỗ trợ Văn phòng Trường</strong> để hỗ trợ công tác hành chính, quản lý thông tin, xử lý số liệu và đồng hành cùng các hoạt động chung của khoa.
+            </p>
+
+            <div class="ftu-pillars-mini">
+              <div class="mini-pill">Năng động &amp; Linh hoạt</div>
+              <div class="mini-pill">Tư duy Logic</div>
+              <div class="mini-pill">Luôn tươi cười</div>
+            </div>
+
+            <div class="qed-footer">
+              <span>Đơn vị: Đại học Ngoại Thương (k64.2515570048@ftu.edu.vn)</span>
+              <span class="qed-square">Q.E.D. &#9786;</span>
+            </div>
+          </article>
+
+          <div class="axioms-column reveal" role="tablist" aria-label="Phẩm chất cá nhân">
+            <button type="button" class="axiom-card active" data-axiom="joy">
+              <div class="axiom-head">
+                <span class="axiom-symbol">&#9786;</span>
+                <div>
+                  <h4>Vui vẻ &amp; Luôn tươi cười</h4>
+                  <small>Nguồn năng lượng tích cực mỗi ngày tại văn phòng</small>
+                </div>
+              </div>
+              <p class="axiom-detail">
+                Luôn giữ thái độ niềm nở, thân thiện và nụ cười rạng rỡ khi đón tiếp, trao đổi với giảng viên, sinh viên và phối hợp cùng đồng đội trong mọi đầu việc.
+              </p>
+            </button>
+
+            <button type="button" class="axiom-card" data-axiom="honesty">
+              <div class="axiom-head">
+                <span class="axiom-symbol">&forall;<sub>1</sub></span>
+                <div>
+                  <h4>Trung thực</h4>
+                  <small>Chuẩn mực trong số liệu &amp; hồ sơ hành chính</small>
+                </div>
+              </div>
+              <p class="axiom-detail">
+                Minh bạch tuyệt đối khi tổng hợp số liệu, quản lý tài liệu hành chính và báo cáo tiến độ công việc với thầy cô, cán bộ khoa.
+              </p>
+            </button>
+
+            <button type="button" class="axiom-card" data-axiom="responsibility">
+              <div class="axiom-head">
+                <span class="axiom-symbol">&forall;<sub>2</sub></span>
+                <div>
+                  <h4>Có trách nhiệm</h4>
+                  <small>Chủ động &amp; bám sát tiến độ công việc</small>
+                </div>
+              </div>
+              <p class="axiom-detail">
+                Sắp xếp thời gian khoa học, linh hoạt hỗ trợ các công việc phát sinh theo yêu cầu của khoa với tinh thần trách nhiệm cao nhất.
+              </p>
+            </button>
+
+            <button type="button" class="axiom-card" data-axiom="careful">
+              <div class="axiom-head">
+                <span class="axiom-symbol">&forall;<sub>3</sub></span>
+                <div>
+                  <h4>Cẩn trọng &amp; Cầu tiến</h4>
+                  <small>Tỉ mỉ chi tiết &amp; không ngừng học hỏi</small>
+                </div>
+              </div>
+              <p class="axiom-detail">
+                Rà soát kỹ lưỡng văn bản hành chính, hàm bảng tính trước khi bàn giao và luôn cầu thị học hỏi quy trình mới để nâng cao chất lượng hỗ trợ.
+              </p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: SKILLS & INTERACTIVE MATH/EXCEL SANDBOX -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 // KHÔNG GIAN KỸ NĂNG &amp; SỐ LIỆU</span>
+          <h2 class="section-title">Ma trận Năng lực &amp; Thực hành Excel</h2>
+          <p class="section-desc">
+            Biểu đồ tọa độ cực chuyển động thể hiện 6 trục thế mạnh cùng bảng thực hành lọc và tính hàm số liệu ngay bên dưới.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="radar-panel reveal">
+            <div class="panel-header">
+              <span>BIỂU ĐỒ TỌA ĐỘ CỰC r(&theta;)</span>
+              <span id="radar-active-label">Chạm vào đỉnh để xem chi tiết</span>
+            </div>
+            <div class="radar-wrap">
+              <svg id="radar-svg" viewBox="0 0 380 360" role="img" aria-label="Biểu đồ năng lực 6 trục"></svg>
+            </div>
+            <div class="radar-readout" id="radar-readout">
+              <strong id="readout-title">Excel &amp; Xử lý hàm số liệu (94%)</strong>
+              <p id="readout-desc">Thành thạo xử lý hàm, lập bảng biểu, lọc và quản lý dữ liệu nhanh chóng, chính xác.</p>
+            </div>
+          </div>
+
+          <div class="skill-pillars">
+            <article class="pillar-card reveal">
+              <div class="pillar-badge">TRỤ CỘT 01 &middot; ĐIỂM A TIN HỌC VĂN PHÒNG</div>
+              <h3>Kỹ năng Tin học Văn phòng</h3>
+              <ul>
+                <li>Đạt <strong>điểm A</strong> các môn Tin học văn phòng tại Đại học Ngoại Thương.</li>
+                <li>Thành thạo <strong>Microsoft Word, Excel</strong> (xử lý hàm, bảng biểu, lọc và quản lý dữ liệu), <strong>PowerPoint</strong>.</li>
+                <li>Khả năng soạn thảo văn bản hành chính, quản lý tài liệu và số liệu nhanh chóng, chính xác.</li>
+              </ul>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-badge">TRỤ CỘT 02 &middot; &Sigma; TƯ DUY LOGIC</div>
+              <h3>Xử lý Số liệu &amp; Tổ chức Khoa học</h3>
+              <ul>
+                <li>Khả năng xử lý số liệu tốt, tư duy logic rõ ràng giúp phân tích và tổng hợp thông tin hiệu quả.</li>
+                <li>Kỹ năng tổ chức công việc, sắp xếp thời gian khoa học và giữ thái độ tích cực.</li>
+              </ul>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-badge">TRỤ CỘT 03 &middot; GIAO TIẾP VUI VẺ</div>
+              <h3>Kỹ năng Mềm &amp; Phối hợp Nhóm</h3>
+              <ul>
+                <li>Khả năng linh hoạt thời gian, sẵn sàng hỗ trợ các công việc phát sinh theo yêu cầu của khoa.</li>
+                <li>Kỹ năng giao tiếp khéo léo, luôn tươi cười và phối hợp làm việc nhóm tốt.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Interactive Excel Sandbox -->
+        <div class="sandbox-card reveal">
+          <div class="sandbox-top">
+            <div>
+              <span class="sandbox-tag">MÔ PHỎNG // XỬ LÝ SỐ LIỆU &amp; HÀM EXCEL</span>
+              <h3>Thử nghiệm Bộ lọc &amp; Tổng hợp Dữ liệu Văn phòng</h3>
+            </div>
+            <div class="sandbox-controls" role="group" aria-label="Các phép toán lọc và tính toán">
+              <button type="button" class="chip active" data-filter="all">Tất cả (&forall;)</button>
+              <button type="button" class="chip" data-filter="excel">Lọc: Số liệu &amp; Excel</button>
+              <button type="button" class="chip" data-filter="admin">Lọc: Hành chính</button>
+              <button type="button" class="chip" data-sort="score">Sắp xếp theo Độ chính xác &darr;</button>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Hạng mục công việc mẫu</th>
+                  <th>Nhóm kỹ năng</th>
+                  <th>Hàm / Công cụ</th>
+                  <th>Chỉ số</th>
+                </tr>
+              </thead>
+              <tbody id="sandbox-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="sandbox-summary" id="sandbox-summary"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: EXPERIENCE & PROOFS -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 // KINH NGHIỆM &amp; CHỨNG MINH THỰC TIỄN</span>
+          <h2 class="section-title">Hoạt động Liên quan tại Khoa &amp; Học tập</h2>
+          <p class="section-desc">
+            Những trải nghiệm thực tế rèn luyện sự cẩn trọng trong dữ liệu và tác phong hỗ trợ nhiệt tình, vui vẻ.
+          </p>
+        </div>
+
+        <div class="proof-filters reveal" role="group" aria-label="Lọc chứng minh thực tiễn">
+          <button type="button" class="chip active" data-proof="all">Tất cả</button>
+          <button type="button" class="chip" data-proof="logistics">Công tác hậu cần</button>
+          <button type="button" class="chip" data-proof="data">Tổng hợp dữ liệu</button>
+          <button type="button" class="chip" data-proof="academic">Thành tích học thuật</button>
+        </div>
+
+        <div class="proof-grid" id="proof-grid">
+          <article class="proof-card reveal" data-category="logistics">
+            <div class="proof-meta">
+              <span>HOẠT ĐỘNG #01</span>
+              <span>HẬU CẦN KHOA</span>
+            </div>
+            <h3>Tham gia hỗ trợ công tác hậu cần do khoa tổ chức</h3>
+            <p>
+              Trực tiếp tham gia chuẩn bị tài liệu, danh sách, điều phối hậu cần và giữ bầu không khí vui vẻ, nhiệt tình khi hỗ trợ các chương trình của khoa.
+            </p>
+            <div class="proof-formula">
+              &there4; Nhiệt tình + Kỷ luật &rarr; Sự kiện vận hành suôn sẻ
+            </div>
+          </article>
+
+          <article class="proof-card reveal" data-category="data">
+            <div class="proof-meta">
+              <span>HOẠT ĐỘNG #02</span>
+              <span>DỮ LIỆU &amp; BÁO CÁO</span>
+            </div>
+            <h3>Tổng hợp dữ liệu &amp; Làm báo cáo tiểu luận nhóm</h3>
+            <p>
+              Đảm nhận thu thập, rà soát, tổng hợp số liệu, trình bày bảng biểu và biên soạn báo cáo tiểu luận logic thông qua các hoạt động nhóm tại FTU.
+            </p>
+            <div class="proof-formula">
+              &there4; &Sigma;(Số liệu nhóm) &rarr; Báo cáo mạch lạc, chính xác
+            </div>
+          </article>
+
+          <article class="proof-card reveal" data-category="academic">
+            <div class="proof-meta">
+              <span>THÀNH TÍCH #03</span>
+              <span>TIN HỌC VĂN PHÒNG</span>
+            </div>
+            <h3>Đạt điểm A các môn Tin học Văn phòng</h3>
+            <p>
+              Làm chủ Microsoft Word, Excel (xử lý hàm, bảng biểu, lọc và quản lý dữ liệu) và PowerPoint để đáp ứng nhanh các yêu cầu nghiệp vụ văn phòng.
+            </p>
+            <div class="proof-formula">
+              &there4; Điểm A &isin; Tập kết quả xuất sắc
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: GROWTH VECTOR / GOALS -->
+    <section id="roadmap" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 // QUỸ ĐẠO PHÁT TRIỂN y = f(t)</span>
+          <h2 class="section-title">Mong muốn trong Tương lai</h2>
+          <p class="section-desc">
+            Không ngừng học hỏi, hoàn thiện tác phong công sở chuyên nghiệp và lan tỏa năng lượng tích cực mỗi ngày.
+          </p>
+        </div>
+
+        <div class="roadmap-layout">
+          <div class="curve-card reveal" aria-hidden="true">
+            <div class="panel-header">
+              <span>ĐỒ THỊ TĂNG TRƯỞNG NĂNG LỰC y = f(t)</span>
+              <span>dy/dt &gt; 0 &#9786;</span>
+            </div>
+            <svg viewBox="0 0 420 230" class="growth-svg">
+              <line x1="40" y1="20" x2="40" y2="195" class="svg-axis" />
+              <line x1="40" y1="195" x2="395" y2="195" class="svg-axis" />
+              <line x1="40" y1="135" x2="395" y2="135" class="svg-grid-line" />
+              <line x1="40" y1="75" x2="395" y2="75" class="svg-grid-line" />
+              <line x1="160" y1="20" x2="160" y2="195" class="svg-grid-line" />
+              <line x1="310" y1="20" x2="310" y2="195" class="svg-grid-line" />
+              <path d="M 40 185 C 110 178, 130 140, 160 120 C 210 88, 260 65, 365 36" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" class="animated-curve" />
+              <path d="M 40 185 C 110 178, 130 140, 160 120 C 210 88, 260 65, 365 36 L 365 195 L 40 195 Z" fill="var(--accent-soft)" />
+              <circle cx="160" cy="120" r="6.5" class="svg-node pulse-dot" />
+              <circle cx="310" cy="52" r="6.5" class="svg-node-accent pulse-dot" />
+              <text x="160" y="102" text-anchor="middle" class="svg-label">t&#8321; (Ngắn hạn)</text>
+              <text x="310" y="34" text-anchor="middle" class="svg-label">t&#8322; (Dài hạn)</text>
+              <text x="392" y="212" text-anchor="end" class="svg-label">t (Thời gian)</text>
+              <text x="48" y="30" class="svg-label">Năng lực</text>
+            </svg>
+          </div>
+
+          <div class="goals-list">
+            <article class="goal-item reveal">
+              <div class="goal-time">t&#8321; // MỤC TIÊU NGẮN HẠN</div>
+              <h3>Tích lũy quy trình hành chính &amp; Hỗ trợ tận tâm</h3>
+              <p>
+                Tích lũy kinh nghiệm thực tế về quy trình hành chính, hỗ trợ tốt nhất với tinh thần vui vẻ, nhanh nhẹn cho các giảng viên và sinh viên trong khoa.
+              </p>
+            </article>
+
+            <article class="goal-item reveal">
+              <div class="goal-time">t&#8322; // MỤC TIÊU DÀI HẠN</div>
+              <h3>Rèn luyện tác phong công sở chuyên nghiệp</h3>
+              <p>
+                Nâng cao các kỹ năng mềm, rèn luyện sự chuyên nghiệp chuẩn mực trong tác phong làm việc công sở của một sinh viên Đại học Ngoại Thương.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">05 // TỌA ĐỘ LIÊN HỆ</span>
+          <h2 class="section-title">Rất vui được Kết nối cùng Quý Thầy Cô &amp; Anh Chị!</h2>
+          <p class="section-desc">
+            Luôn sẵn sàng trao đổi về vị trí Cộng tác viên Hỗ trợ Văn phòng tại Đại học Ngoại Thương.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <div class="contact-profile-mini">
+              <img src="assets/quynh-nhu.jpg" alt="Hồ Thị Quỳnh Như" class="contact-avatar" />
+              <div>
+                <strong>Hồ Thị Quỳnh Như</strong>
+                <p class="contact-mini-sub">Sinh viên Năm 2 Digital Marketing &middot; Đại học Ngoại Thương</p>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-k">SỐ ĐIỆN THOẠI</span>
+              <div class="contact-action">
+                <a href="tel:0976395331" class="contact-v">0976 395 331</a>
+                <button type="button" class="chip copy-trigger" data-copy="0976395331" data-label="Số điện thoại">Sao chép</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-k">EMAIL ĐẠI HỌC NGOẠI THƯƠNG</span>
+              <div class="contact-action">
+                <a href="mailto:k64.2515570048@ftu.edu.vn" class="contact-v">k64.2515570048@ftu.edu.vn</a>
+                <button type="button" class="chip copy-trigger" data-copy="k64.2515570048@ftu.edu.vn" data-label="Email">Sao chép</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="quick-mail-form">
+            <div class="panel-header">
+              <span>GỬI LỜI NHẮN NHANH &rarr; MAILTO</span>
+              <span>FTU &middot; &#9786;</span>
+            </div>
+            <label>
+              <span>Tên / Đơn vị liên hệ</span>
+              <input type="text" id="sender-name" placeholder="Ví dụ: Văn phòng Khoa / Thầy Cô..." required />
+            </label>
+            <label>
+              <span>Nội dung trao đổi</span>
+              <textarea id="sender-msg" rows="3" placeholder="Mời trao đổi lịch phỏng vấn hoặc công việc hỗ trợ văn phòng..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Mở ứng dụng Email để gửi &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Hồ Thị Quỳnh Như &mdash; Sinh viên Đại học Ngoại Thương (FTU) &middot; Luôn tươi cười &amp; tận tâm.</p>
+      <p>y = x&sup2; (smiling curve) &middot; Q.E.D. &#9786;</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
